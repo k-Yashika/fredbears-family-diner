@@ -1,3 +1,4 @@
+import FredbearModel from "./FredbearModel"
 import Nav from "./Nav"
 
 const Hero = () => {
@@ -10,7 +11,7 @@ const Hero = () => {
 
           <div className="hero-content">
               <p className="hero-tag">Where Every Night is Show Night</p>
-              <h1 className="hero-title glitch">Fredbear's
+              <h1 className="hero-title glitch">Fredbear&apos;s 
                   <span>Family</span>
                   Diner</h1>
             <p className="hero-subtitle">
@@ -22,6 +23,10 @@ const Hero = () => {
                 <a className="btn-ghost">View Shows</a>
             </div>
           </div>
+
+          <div className="pointer-events-none absolute right-[-8%] top-[28%] z-20 h-[50vh] w-[65vw]">
+        <FredbearModel />
+      </div>
 
           <div className="hero-mascot">
     <div className="mascot-ring"></div>

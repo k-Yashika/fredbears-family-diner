@@ -11,7 +11,7 @@ const Hero = () => {
 
           <div className="hero-content">
               <p className="hero-tag">Where Every Night is Show Night</p>
-              <h1 className="hero-title glitch">Fredbear&apos;s 
+              <h1 className="hero-title">Fredbear&apos;s 
                   <span>Family</span>
                   Diner</h1>
             <p className="hero-subtitle">
@@ -24,9 +24,9 @@ const Hero = () => {
             </div>
           </div>
 
-          <div className="pointer-events-none absolute right-[-8%] top-[28%] z-20 h-[50vh] w-[65vw]">
+          {/* <div className="absolute right-[8%] top-[10%] h-[700px] w-[650px] z-20">
         <FredbearModel />
-      </div>
+      </div> */}
 
           <div className="hero-mascot">
     <div className="mascot-ring"></div>

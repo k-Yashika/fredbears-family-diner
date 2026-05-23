@@ -1,6 +1,7 @@
 import Hero from "~/components/Hero";
 import type { Route } from "./+types/home";
 import Nav from "~/components/Nav";
+import Features from "~/components/Features";
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -14,6 +15,7 @@ export default function Home() {
     <>
     {/* <Nav /> */}
     <Hero />
+    <Features />
     </>
   );
 }

@@ -3,7 +3,7 @@ import React from 'react'
 const Nav = () => {
   return (
     <nav className="nav">
-        <a>Fredbear's <span>Family Diner</span></a>
+        <a className="nav-logo">Fredbear's <span>Family Diner</span></a>
         <ul className="nav-links">
             <li><a href="/">About</a></li>
             <li><a href="/">Shows</a></li>

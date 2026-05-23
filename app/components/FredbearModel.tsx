@@ -1,30 +1,25 @@
-import { Canvas } from "@react-three/fiber";
-import { OrbitControls, useGLTF } from "@react-three/drei";
+import * as THREE from 'three';
+import {useGLTF} from "@react-three/drei";
+import { Canvas } from '@react-three/fiber';
 
-function Fredbear() {
-  const { scene } = useGLTF("/models/fredbear.glb");
+function BearModel(){
+  const scene = useGLTF("/models/fredbear.glb");
 
   return (
-    <primitive
-  object={scene}
-  scale={0.34}
-  position={[1.8, -1.5, 0]}
-  rotation={[0, Math.PI + 0.8, 0]}
-/>
-  );
+    <primitive 
+    object={scene}
+    scale={0.5}
+    position={[0,-1,0]}
+    rotation={[0,Math.PI / 4,0]}/>
+  )
 }
 
-export default function FredbearModel() {
-  return (
-    <Canvas camera={{ position: [0, 1.4, 13], fov: 45 }}>
-      <directionalLight position={[3, 5, 5]} intensity={2.4} />
-      <directionalLight position={[-4, 2, 3]} intensity={0.8} />
+export default function FredbearModel(){
+  return(
+    <Canvas camera={{ position: [0, 0, 13], fov: 10 }}>
+      <ambientLight intensity={0.5}/>
 
-      <Fredbear />
-
-      {/* <OrbitControls /> */}
+      <BearModel/>
     </Canvas>
-  );
+  )
 }
-
-useGLTF.preload("/models/fredbear.glb");

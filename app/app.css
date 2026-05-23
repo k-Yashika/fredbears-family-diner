@@ -4,29 +4,29 @@
   --font-creepster: "Creepster", cursive;
   --font-special: "Special Elite", serif;
   --font-oswald: "Oswald", sans-serif;
+
+  /* Add these here too */
+  --color-gold: #E8B84B;
+  --color-gold-dark: #A07B1E;
+  --color-purple: #6B2FA0;
+  --color-purple-light: #9B59D0;
+  --color-cream: #F5EDD6;
+  --color-dark: #0A0608;
+  --color-dark2: #130D10;
+  --color-dark3: #1C1218;
+  --color-red: #8B1A1A;
+  --color-muted: #7A6B5A;
 }
 
+
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
- 
-  :root {
-    --gold: #E8B84B;
-    --gold-dark: #A07B1E;
-    --purple: #6B2FA0;
-    --purple-light: #9B59D0;
-    --cream: #F5EDD6;
-    --dark: #0A0608;
-    --dark2: #130D10;
-    --dark3: #1C1218;
-    --red: #8B1A1A;
-    --text-muted: #7A6B5A;
-  }
  
   html { scroll-behavior: smooth; }
  
   body {
-    background: var(--dark);
+    background: var(--color-dark);
     color: var(--cream);
-    font-family: 'Special Elite', serif;
+    font-family: 'Creepster', cursive;
     overflow-x: hidden;
     cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='10' r='4' fill='%23E8B84B' opacity='0.8'/%3E%3C/svg%3E") 10 10, auto;
   }
@@ -96,11 +96,11 @@
   }
  
   .hero-tag {
-    font-family: 'Oswald', sans-serif;
-    font-size: 0.75rem;
+    font-family: 'Creepster', cursive;
+    font-size: 1.5rem;
     font-weight: 300;
     letter-spacing: 0.4em;
-    color: var(--gold);
+    color: var(--color-gold);
     text-transform: uppercase;
     margin-bottom: 1.5rem;
     opacity: 0;
@@ -111,7 +111,7 @@
     font-family: 'Creepster', cursive;
     font-size: clamp(3rem, 5vw, 5.5rem);
     line-height: 1.0;
-    color: var(--cream);
+    color: var(--color-cream);
     margin-bottom: 0.5rem;
     text-shadow: 0 0 60px rgba(232,184,75,0.2);
     opacity: 0;
@@ -119,14 +119,14 @@
   }
  
   .hero-title span {
-    color: var(--gold);
+    color: var(--color-gold);
     display: block;
   }
  
   .hero-subtitle {
-    font-family: 'Special Elite', serif;
-    font-size: 1rem;
-    color: var(--text-muted);
+    font-family: 'Creepster', cursive;
+    font-size: 1.5rem;
+    color: var(--color-muted);
     line-height: 1.8;
     margin-bottom: 2.5rem;
     max-width: 440px;
@@ -143,14 +143,14 @@
   }
  
   .btn-primary {
-    font-family: 'Oswald', sans-serif;
+    font-family: 'Creepster', sans-serif;
     font-weight: 700;
     letter-spacing: 0.15em;
     text-transform: uppercase;
     font-size: 0.85rem;
     padding: 0.85rem 2rem;
-    background: var(--gold);
-    color: var(--dark);
+    background: var(--color-gold);
+    color: var(--color-dark);
     border: none;
     cursor: pointer;
     text-decoration: none;
@@ -161,19 +161,19 @@
   }
  
   .btn-primary:hover {
-    background: var(--cream);
+    background: var(--color-cream);
     transform: translateY(-2px);
   }
  
   .btn-ghost {
-    font-family: 'Oswald', sans-serif;
+    font-family: 'Creepster', cursive;
     font-weight: 300;
     letter-spacing: 0.15em;
     text-transform: uppercase;
     font-size: 0.85rem;
     padding: 0.85rem 2rem;
     background: transparent;
-    color: var(--cream);
+    color: var(--color-cream);
     border: 1px solid rgba(245,237,214,0.2);
     cursor: pointer;
     text-decoration: none;
@@ -182,8 +182,8 @@
   }
  
   .btn-ghost:hover {
-    border-color: var(--gold);
-    color: var(--gold);
+    border-color: var(--color-gold);
+    color: var(--color-gold);
   }
  
   .est-badge {
@@ -270,12 +270,12 @@
   .divider-icon {
     font-family: 'Creepster', cursive;
     font-size: 1.4rem;
-    color: var(--gold);
+    color: var(--color-gold);
   }
  
   /* ===== WARNING TICKER ===== */
   .ticker {
-    background: var(--red);
+    background: var(--color-red);
     padding: 0.6rem 0;
     overflow: hidden;
     white-space: nowrap;
@@ -289,7 +289,7 @@
     font-size: 0.75rem;
     letter-spacing: 0.25em;
     text-transform: uppercase;
-    color: var(--cream);
+    color: var(--color-cream);
   }
  
   /* ===== FEATURES SECTION ===== */
@@ -301,7 +301,7 @@
     font-family: 'Oswald', sans-serif;
     font-size: 0.7rem;
     letter-spacing: 0.5em;
-    color: var(--gold);
+    color: var(--color-gold);
     text-transform: uppercase;
     margin-bottom: 1rem;
   }
@@ -311,6 +311,7 @@
     font-size: clamp(2rem, 4vw, 3.5rem);
     line-height: 1.1;
     margin-bottom: 3rem;
+    color: var(--color-cream);
   }
  
   .features-grid {
@@ -321,7 +322,7 @@
   }
  
   .feature-card {
-    background: var(--dark2);
+    background: var(--color-dark2);
     padding: 2.5rem 2rem;
     position: relative;
     overflow: hidden;
@@ -335,15 +336,15 @@
     left: 0;
     right: 0;
     height: 2px;
-    background: var(--gold);
+    background: var(--color-gold);
     transform: scaleX(0);
     transition: transform 0.4s ease;
   }
  
   .feature-card:hover::before { transform: scaleX(1); }
-  .feature-card:hover { background: var(--dark3); }
+  .feature-card:hover { background: var(--color-dark3); }
  
-  .feature-num {
+  .feature-number {
     font-family: 'Creepster', cursive;
     font-size: 4rem;
     color: rgba(232,184,75,0.08);
@@ -364,20 +365,20 @@
     font-size: 1.1rem;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    color: var(--gold);
+    color: var(--color-gold);
     margin-bottom: 0.75rem;
   }
  
   .feature-desc {
     font-size: 0.9rem;
-    color: var(--text-muted);
+    color: var(--color-muted);
     line-height: 1.8;
   }
  
   /* ===== SHOW TIMES SECTION ===== */
   .showtimes {
     padding: 6rem 6rem;
-    background: var(--dark2);
+    background: var(--color-dark2);
     position: relative;
     overflow: hidden;
   }
@@ -411,7 +412,7 @@
   }
  
   .time-card:hover {
-    border-color: var(--gold);
+    border-color: var(--color-gold);
     transform: translateY(-4px);
   }
  
@@ -420,29 +421,29 @@
     font-size: 0.7rem;
     letter-spacing: 0.35em;
     text-transform: uppercase;
-    color: var(--text-muted);
+    color: var(--color-muted);
     margin-bottom: 0.5rem;
   }
  
   .time-value {
     font-family: 'Creepster', cursive;
     font-size: 2rem;
-    color: var(--gold);
+    color: var(--color-gold);
     line-height: 1;
     margin-bottom: 0.25rem;
   }
  
   .time-note {
     font-size: 0.75rem;
-    color: var(--text-muted);
+    color: var(--color-muted);
   }
  
   .time-card.featured {
-    border-color: var(--purple-light);
+    border-color: var(--color-purple-light);
     background: rgba(107,47,160,0.08);
   }
  
-  .time-card.featured .time-value { color: var(--purple-light); }
+  .time-card.featured .time-value { color: var(--color-purple-light); }
  
   /* ===== GALLERY / POLAROID ===== */
   .gallery-section {
@@ -458,7 +459,7 @@
   }
  
   .polaroid {
-    background: #F5EDD6;
+    background: var(--color-cream);
     padding: 1rem 1rem 3rem;
     transform: rotate(-2deg);
     box-shadow: 4px 4px 20px rgba(0,0,0,0.5);
@@ -488,14 +489,14 @@
   .polaroid-caption {
     font-family: 'Special Elite', serif;
     font-size: 0.7rem;
-    color: #333;
+    color: var(--color-muted);
     text-align: center;
   }
  
   /* ===== TESTIMONIAL ===== */
   .testimonial-section {
     padding: 6rem 6rem;
-    background: var(--dark3);
+    background: var(--color-dark3);
     text-align: center;
     position: relative;
   }
@@ -515,7 +516,7 @@
     font-family: 'Special Elite', serif;
     font-size: 1.4rem;
     line-height: 1.8;
-    color: var(--cream);
+    color: var(--color-cream);
     max-width: 600px;
     margin: 0 auto 2rem;
     position: relative;
@@ -527,7 +528,7 @@
     font-size: 0.8rem;
     letter-spacing: 0.3em;
     text-transform: uppercase;
-    color: var(--gold);
+    color: var(--color-gold);
   }
  
   /* ===== NAV ===== */
@@ -547,13 +548,13 @@
  
   .nav-logo {
     font-family: 'Creepster', cursive;
-    font-size: 1.5rem;
-    color: var(--gold);
+    font-size: 1.8rem;
+    color: var(--color-gold);
     text-decoration: none;
     letter-spacing: 0.05em;
   }
  
-  .nav-logo span { color: var(--cream); }
+  .nav-logo span { color: var(--color-cream); }
  
   .nav-links {
     display: flex;
@@ -563,20 +564,20 @@
  
   .nav-links a {
     font-family: 'Oswald', sans-serif;
-    font-size: 0.8rem;
+    font-size: 1rem;
     font-weight: 300;
     letter-spacing: 0.2em;
     text-transform: uppercase;
-    color: var(--text-muted);
+    color: var(--color-muted);
     text-decoration: none;
     transition: color 0.2s;
   }
  
-  .nav-links a:hover { color: var(--gold); }
+  .nav-links a:hover { color: var(--color-gold); }
  
   /* ===== FOOTER ===== */
   footer {
-    background: #050304;
+    background: var(--color-dark1);
     padding: 3rem 6rem;
     border-top: 1px solid rgba(232,184,75,0.1);
     display: grid;
@@ -588,13 +589,13 @@
   .footer-logo {
     font-family: 'Creepster', cursive;
     font-size: 2rem;
-    color: var(--gold);
+    color: var(--color-gold);
     margin-bottom: 0.75rem;
   }
  
   .footer-desc {
     font-size: 0.85rem;
-    color: var(--text-muted);
+    color: var(--color-muted);
     line-height: 1.8;
   }
  
@@ -603,7 +604,7 @@
     font-size: 0.7rem;
     letter-spacing: 0.35em;
     text-transform: uppercase;
-    color: var(--gold);
+    color: var(--color-gold);
     margin-bottom: 1.25rem;
   }
  
@@ -616,15 +617,15 @@
  
   .footer-links a {
     font-size: 0.85rem;
-    color: var(--text-muted);
+    color: var(--color-muted);
     text-decoration: none;
     transition: color 0.2s;
   }
  
-  .footer-links a:hover { color: var(--cream); }
+  .footer-links a:hover { color: var(--color-cream); }
  
   .footer-bottom {
-    background: #050304;
+    background: var(--color-dark1);
     padding: 1.25rem 6rem;
     display: flex;
     justify-content: space-between;

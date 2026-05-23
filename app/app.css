@@ -347,7 +347,7 @@
   .feature-number {
     font-family: 'Creepster', cursive;
     font-size: 4rem;
-    color: rgba(232,184,75,0.08);
+    color: var(--color-cream);
     line-height: 1;
     margin-bottom: 0.5rem;
     display: block;

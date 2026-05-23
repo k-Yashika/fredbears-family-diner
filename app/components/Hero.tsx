@@ -24,9 +24,9 @@ const Hero = () => {
             </div>
           </div>
 
-          {/* <div className="absolute right-[8%] top-[10%] h-[700px] w-[650px] z-20">
+          <div className="absolute right-[8%] top-[10%] h-[700px] w-[650px] z-20">
         <FredbearModel />
-      </div> */}
+      </div>
 
           <div className="hero-mascot">
     <div className="mascot-ring"></div>
